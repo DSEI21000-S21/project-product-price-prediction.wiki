@@ -1,9 +1,9 @@
 Text Features
-## **- Data Cleaning**
+## **Data Cleaning**
 
-## **- Text Vectorization**
+## **Text Vectorization**
 
-## **- Dimension Reduction**
+## **Dimension Reduction**
 ### 1. Linear Discriminant Analysis
 * LDA uses both X and y for prediction. For X, I used the vectorized item_description column with 10,000 features. For y, I used the category (c1)
 * Originally, I want to use LDA to reduce the dimensions from 10,000 columns to 10 features in 50,000 samples. However, the algorithm is computationally intensive. It didn't finish computing after waiting for 45 mins. 
@@ -21,4 +21,4 @@ Text Features
 
 
 
-## **- Visualization**
+## **Visualization**
