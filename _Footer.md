@@ -1,6 +1,5 @@
 # Data - Visualization
 
-## **Main Category Ranking**
 ### 1. Most popular category  
 * Counted the unique values in c1 (main category) and in brand_name. For x, sort the values with descending order.  
 * Used "plotly.graph_object" module to visual the ranking result with bar chart
